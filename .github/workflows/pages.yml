@@ -180,7 +180,7 @@ jobs:
       - name: 公開用ファイルをまとめる
         run: |
           mkdir -p _site
-          cp -r index.html manifest.webmanifest sw.js css js icons player _site/
+          cp -r index.html manifest.webmanifest sw.js css js icons _site/
           cp -r data _site/
 
       - uses: actions/upload-pages-artifact@v4
